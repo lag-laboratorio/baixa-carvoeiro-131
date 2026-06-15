@@ -1,0 +1,36 @@
+name: carvoeiro_env
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  # Interpretador
+  - python=3.9
+
+  # Interface interativa
+  - jupyter
+  - notebook
+  - ipykernel
+
+  # Manipulação de dados
+  - pandas>=1.5
+  - numpy>=1.23
+
+  # Visualização
+  - matplotlib>=3.6
+  - seaborn>=0.12
+
+  # Extração de PDF legado
+  - pip:
+    - pdfplumber>=0.9
+
+  # Análise estatística complementar
+  - scipy>=1.9
+
+# ============================================================
+# Como usar:
+#   conda env create -f environment.yml
+#   conda activate carvoeiro_env
+#   python -m ipykernel install --user --name=carvoeiro_env
+#   jupyter notebook
+# ============================================================
